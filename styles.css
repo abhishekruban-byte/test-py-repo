@@ -1,0 +1,59 @@
+.filmhead {
+    border: 2px solid black;
+    font-size: 24px;
+}
+
+.subhcontainer {
+    background-image: linear-gradient(to top, blue, pink, yellow, white);
+    padding: 10px;
+}
+
+.section-img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.section-box {
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+}
+
+.hollywood-box {
+    background: linear-gradient(135deg, #1f1f1f, #3b3b3b);
+}
+
+.bollywood-box {
+    background: linear-gradient(135deg, #292929, #494949);
+}
+
+.kollywood-box {
+    background: linear-gradient(135deg, #222, #555);
+}
+
+.btn-round {
+    border-radius: 30px;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.card-body a {
+    color: #ff9800;
+    font-weight: bold;
+    cursor: pointer;
+}
+.story-box {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    color: #333;
+    font-size: 14px;
+}
+
+
+
+
+    

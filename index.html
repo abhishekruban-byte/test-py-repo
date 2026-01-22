@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>FilmFever</title>
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+
+<body>
+<div class="container mt-4">
+
+    <h1 class="text-center filmhead">WELCOME TO FILMFEVER</h1>
+    <h3 class="text-center mb-4 subhcontainer">Find your favourite one</h3>
+
+    <!-- ================= HOLLYWOOD SECTION ================= -->
+    <div class="movie-section container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-4">
+                <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1764430896/tita_rhxjwy.jpg" class="section-img">
+            </div>
+            <div class="col-md-8">
+                <div class="section-box hollywood-box">
+                    <h2 class="section-title">Hollywood Film Industry</h2>
+                    <p>Hollywood is the world’s most influential film industry.</p>
+
+                    <div class="text-center">
+                        <a class="btn btn-warning btn-lg btn-round"
+                           data-toggle="collapse"
+                           href="#hollywoodMovies">
+                            Explore Hollywood Movies
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOLLYWOOD MOVIES -->
+    <div id="hollywoodMovies" class="collapse mt-4">
+        <div class="row">
+
+            <!-- Avatar -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766424924/avatar_v2halj.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Avatar: Fire and Ash (2025)</h5>
+                        <p><strong>Director:</strong> James Cameron</p>
+                        <p><strong>Cast:</strong> Sam Worthington, Zoe Saldaña, Kate Winslet</p>
+
+                        <a data-toggle="collapse" href="#hplot1">Story Plot</a>
+                        <div id="hplot1" class="collapse story-box mt-2">
+                            Jake Sully and Neytiri face a new fiery Na’vi tribe led by Varang,
+                            forcing Pandora into another brutal war.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wake Up Dead Man -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425021/wake_pxbujl.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Wake Up Dead Man (2025)</h5>
+                        <p><strong>Director:</strong> Rian Johnson</p>
+                        <p><strong>Cast:</strong> Daniel Craig, Glenn Close</p>
+
+                        <a data-toggle="collapse" href="#hplot2">Story Plot</a>
+                        <div id="hplot2" class="collapse story-box mt-2">
+                            Benoit Blanc investigates an impossible murder inside a church,
+                            uncovering shocking secrets.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- One Battle After Another -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766424972/battt_f4facy.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>One Battle After Another (2025)</h5>
+                        <p><strong>Director:</strong> Paul Thomas Anderson</p>
+                        <p><strong>Cast:</strong> Leonardo DiCaprio, Sean Penn</p>
+
+                        <a data-toggle="collapse" href="#hplot3">Story Plot</a>
+                        <div id="hplot3" class="collapse story-box mt-2">
+                            A retired revolutionary is forced back into violence to save his daughter.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= BOLLYWOOD SECTION ================= -->
+    <div class="movie-section container mt-5">
+        <div class="section-box bollywood-box text-center">
+            <h2 class="section-title">Bollywood Film Industry</h2>
+            <a class="btn btn-success btn-lg btn-round"
+               data-toggle="collapse"
+               href="#bollywoodMovies">
+                Explore Bollywood Movies
+            </a>
+        </div>
+    </div>
+
+    <!-- BOLLYWOOD MOVIES -->
+    <div id="bollywoodMovies" class="collapse mt-4">
+        <div class="row">
+
+            <!-- Kaantha -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425295/kaan_hugbny.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Kaantha (2025)</h5>
+                        <p><strong>Director:</strong> Selvamani Selvaraj</p>
+                        <p><strong>Cast:</strong> Dulquer Salmaan, Rana Daggubati</p>
+
+                        <a data-toggle="collapse" href="#bplot1">Story Plot</a>
+                        <div id="bplot1" class="collapse story-box mt-2">
+                            A murder during a 1950s film shoot exposes ego, power, and secrets.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Saiyaara -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425330/saiyaa_jx2qkc.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Saiyaara (2025)</h5>
+                        <p><strong>Director:</strong> Mohit Suri</p>
+                        <p><strong>Cast:</strong> Ahaan Panday, Aneet Padda</p>
+
+                        <a data-toggle="collapse" href="#bplot2">Story Plot</a>
+                        <div id="bplot2" class="collapse story-box mt-2">
+                            Two musicians fall in love as success and heartbreak test their bond.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tere Ishq Mein -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425365/tere_gijqk3.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Tere Ishq Mein (2025)</h5>
+                        <p><strong>Director:</strong> Aanand L. Rai</p>
+                        <p><strong>Cast:</strong> Dhanush, Kriti Sanon</p>
+
+                        <a data-toggle="collapse" href="#bplot3">Story Plot</a>
+                        <div id="bplot3" class="collapse story-box mt-2">
+                            A dark love story of obsession, heartbreak, and emotional conflict.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= KOLLYWOOD SECTION ================= -->
+    <div class="movie-section container mt-5 mb-5">
+        <div class="section-box kollywood-box text-center">
+            <h2 class="section-title">Kollywood Film Industry</h2>
+            <a class="btn btn-primary btn-lg btn-round"
+               data-toggle="collapse"
+               href="#kollywoodMovies">
+                Explore Kollywood Movies
+            </a>
+        </div>
+    </div>
+
+    <!-- KOLLYWOOD MOVIES -->
+    <div id="kollywoodMovies" class="collapse mt-4">
+        <div class="row">
+
+            <!-- Kombuseevi -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425725/kkk_nkq3wl.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Kombuseevi (2025)</h5>
+                        <p><strong>Director:</strong> Ponram</p>
+                        <p><strong>Cast:</strong> Shanmuga Pandian, Sarathkumar</p>
+
+                        <a data-toggle="collapse" href="#kplot1">Story Plot</a>
+                        <div id="kplot1" class="collapse story-box mt-2">
+                            Two villagers enter the dangerous world of drug trafficking to survive.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dude -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425675/dude_pj0jpa.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Dude (2025)</h5>
+                        <p><strong>Director:</strong> Keerthiswaran</p>
+                        <p><strong>Cast:</strong> Pradeep Ranganathan, Mamitha Baiju</p>
+
+                        <a data-toggle="collapse" href="#kplot2">Story Plot</a>
+                        <div id="kplot2" class="collapse story-box mt-2">
+                            A fun romantic journey of friendship, love, and emotional maturity.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jana Nayagan -->
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://res.cloudinary.com/dg0aqcm2n/image/upload/v1766425771/jana_nayagan_fejbrp.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Jana Nayagan (2026)</h5>
+                        <p><strong>Director:</strong> H. Vinoth</p>
+                        <p><strong>Cast:</strong> Vijay, Pooja Hegde</p>
+
+                        <a data-toggle="collapse" href="#kplot3">Story Plot</a>
+                        <div id="kplot3" class="collapse story-box mt-2">
+                            A mass political thriller about justice, leadership, and power.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
+
+
